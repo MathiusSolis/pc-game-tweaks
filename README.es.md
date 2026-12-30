@@ -8,6 +8,7 @@ instalarlo y sus releases.
 
 ## B
 
+- [Boss Rally](https://github.com/MathiusSolis/boss-rally-tweaks)
 - [Buggy](https://github.com/MathiusSolis/buggy-tweaks)
 
 ## L
