@@ -6,6 +6,10 @@ Patches for PC games that I have made with Claude (or other AI agents or models)
 rates, wide screens and similar problems. Each one has its own repository, with what it fixes, how to install it and
 its releases.
 
+## B
+
+- [Buggy](https://github.com/MathiusSolis/buggy-tweaks)
+
 ## L
 
 - [LEGO Batman 2: DC Super Heroes](https://github.com/MathiusSolis/lego-batman2-tweaks)

@@ -6,6 +6,10 @@ Parches para juegos de PC que he hecho con Claude (u otros agentes o modelos de 
 cuadros altas, pantallas anchas y problemas parecidos. Cada uno tiene su propio repositorio, con lo que arregla, cómo
 instalarlo y sus releases.
 
+## B
+
+- [Buggy](https://github.com/MathiusSolis/buggy-tweaks)
+
 ## L
 
 - [LEGO Batman 2: DC Super Heroes](https://github.com/MathiusSolis/lego-batman2-tweaks)
