@@ -13,6 +13,7 @@ its releases.
 
 ## L
 
+- [Last Bronx](https://github.com/MathiusSolis/last-bronx-tweaks)
 - [LEGO Batman 2: DC Super Heroes](https://github.com/MathiusSolis/lego-batman2-tweaks)
 - [LEGO Harry Potter Collection](https://github.com/MathiusSolis/lego-harry-potter-collection-tweaks)
 - [LEGO Harry Potter: Years 5-7](https://github.com/MathiusSolis/lego-harry-potter-years-5-7-tweaks)
